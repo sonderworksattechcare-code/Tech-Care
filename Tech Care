@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech-Care IT Counseling</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<style>
+:root {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --border: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(90%, 1100px);
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.logo {
+  font-weight: 800;
+  color: var(--accent-strong);
+  text-decoration: none;
+  font-size: 1.35rem;
+}
+
+.primary-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.primary-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.primary-nav a:hover {
+  color: var(--accent);
+}
+
+.hero {
+  background: linear-gradient(120deg, #e0f2fe 0%, #f0fdf4 100%);
+  color: #0f172a;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.35rem;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.section-white {
+  background: var(--surface);
+}
+
+.section-light {
+  background: var(--bg);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.07);
+}
+
+blockquote {
+  margin: 1rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-style: normal;
+  color: var(--text);
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 640px;
+}
+
+.contact-form label {
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+@media (max-width: 780px) {
+  .site-header .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .primary-nav {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .container {
+    padding: 2rem 0;
+  }
+}
+</style>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">Tech-Care</a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Your trusted partner for IT solutions and counseling</h1>
+        <p>We help small businesses and teams build secure, scalable infrastructure with support at every step.</p>
+        <a href="#contact" class="btn btn-primary">Get a Free Assessment</a>
+      </div>
+    </section>
+
+    <section id="about" class="section-light">
+      <div class="container">
+        <h2>About Tech-Care</h2>
+        <p>Tech-Care provides personalized IT counseling, project planning, and managed services. Our goal is to reduce downtime, optimize cost, and help your team succeed.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section-white">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>IT Strategy</h3>
+            <p>Roadmaps, compliance, and governance consulting tailored to your business needs.</p>
+          </article>
+          <article class="card">
+            <h3>Cloud Solutions</h3>
+            <p>Migration, architecture, and optimization on AWS, Azure, and Google Cloud.</p>
+          </article>
+          <article class="card">
+            <h3>Security</h3>
+            <p>Assessment, monitoring, and response to keep your data and users safe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section-light">
+      <div class="container">
+        <h2>What clients say</h2>
+        <blockquote>
+          <p>"Tech-Care transformed our infrastructure and gave us confidence in our security posture."</p>
+          <cite>- Casey P., CEO</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="section-white">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form action="#" method="post" class="contact-form" aria-label="Contact form">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Tech-Care. Built with care for your team.</p>
+    </div>
+  </footer>
+</body>
+</html>
